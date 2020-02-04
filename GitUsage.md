@@ -72,11 +72,12 @@ git push --mirror https://github.com/kamome-e/new-hoge.git
 
 ## メンテナンス
 https://stackoverflow.com/questions/17683295/git-bash-error-rpc-failed-result-18-htp-code-200b-1kib-s
+
 リモートリポジトリ上で実行。以下をひとつづつ試し、効果がなければ次を試す。
-1. git gc
-1. git gc --aggressive
-1. git repack -a -f -d --window=250 --depth=250
-1. git config http.postBuffer 24288000
+1. `git gc`
+1. `git gc --aggressive`
+1. `git repack -a -f -d --window=250 --depth=250`
+1. `git config http.postBuffer 24288000`
 
 ## Gitのお勉強アプリ
 
