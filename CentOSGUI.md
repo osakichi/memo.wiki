@@ -16,6 +16,12 @@ dnf group --hidden list
 dnf group install GNOME
 `
 
+デフォルト環境の変更
+`systemctl set-default graphical.target`
+`systemctl set-default multi-user.target`
+
+確認の解消
+
 ①tigervnc-serverのインストール
 
 `
