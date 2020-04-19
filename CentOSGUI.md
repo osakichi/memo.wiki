@@ -21,7 +21,7 @@ systemctl set-default graphical.target # 変える
 systemctl set-default multi-user.target # 戻す
 </pre>
 
-確認の解消
+確認の解消（は無くなった？）
 
 ①tigervnc-serverのインストール
 <pre>
