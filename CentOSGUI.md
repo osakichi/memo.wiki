@@ -11,27 +11,24 @@ CentOS 7でもxinetdを使った方法でVNCサーバの構築は可能だが、
 
 GUI環境を入れる
 
-`
-dnf group --hidden list
-dnf group install GNOME
-`
+`dnf group --hidden list
+dnf group install GNOME`
 
 デフォルト環境の変更
+
 `systemctl set-default graphical.target`
+
 `systemctl set-default multi-user.target`
 
 確認の解消
 
 ①tigervnc-serverのインストール
 
-`
-yum install tigervnc-server
-`
+`yum install tigervnc-server`
 
 ②サービスとポート番号の登録
 
-`
-firewall-cmd --new-service=rfb --permanent
+`firewall-cmd --new-service=rfb --permanent
 success
 firewall-cmd --service=rfb --add-port=5900/tcp --permanent
 success
@@ -45,8 +42,7 @@ success
 
 ③XDM認証を有効にする
 
-`
-# vim /etc/gdm/custom.conf
+`# vim /etc/gdm/custom.conf
 ↓記述
 -------------------------------
 # GDM configuration storage
