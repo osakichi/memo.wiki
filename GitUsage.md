@@ -32,13 +32,17 @@ git config --global http.sslVerify false
 ```
 
 ### パスワードの保存設定
-git-credentialを使う
+git-credential-storeを使う（平文でファイルに保存する）
 ```
 git config --global credential.helper store
 ```
-上記は平文でファイルに保存する設定。他にもいろいろある（@cache@とか@osxkeychain@とか）
+git-credential-cacheを使う（平文でファイルに保存する）
+```
+git config --global credential.helper cache
+```
+他にもいろいろある（`wincred`とか`osxkeychain`とか`libsecret`とか）
 ただし使えるのはバージョン1.7.9以降。
-これより古い場合は@.netrc@を使う方法しかない。
+これより古い場合は`.netrc`を使う方法しかない。
 
 ## リモートリポジトリ作成
 リポジトリサーバ上で以下を実行
