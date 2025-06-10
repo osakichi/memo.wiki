@@ -36,9 +36,9 @@ git-credential-storeを使う（平文でファイルに保存する）
 ```
 git config --global credential.helper store
 ```
-git-credential-cacheを使う（平文でファイルに保存する）
+git-credential-cacheを使う（一時的にメモリにキャッシュする）
 ```
-git config --global credential.helper cache
+git config --global credential.helper 'cache --timeout=72000'
 ```
 他にもいろいろある（`wincred`とか`osxkeychain`とか`libsecret`とか）
 ただし使えるのはバージョン1.7.9以降。
