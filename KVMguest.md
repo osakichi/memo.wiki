@@ -26,6 +26,12 @@ virt-clone --auto-clone --original 旧マシン名 --name 新マシン名
 ```
 
 ---
+### 仮想マシンの名前変更
+```
+virsh domrename 旧マシン名 新マシン名
+```
+
+---
 ### 仮想マシンの作成
 ```
 virt-install --name マシン名 --vcpus 2 --ram 1024 \
